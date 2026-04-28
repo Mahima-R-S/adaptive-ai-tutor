@@ -1,6 +1,6 @@
-# 🎓 Adaptive AI Tutor
+# 🎓 RAG Tutor — Multi-LLM Comparison & Evaluation
 
-Adaptive AI Tutor is a premium, AI-powered learning platform designed to help students master their study materials through intelligent retrieval, multi-model analysis, and interactive assessments. This project leverages the latest LLM technologies (Gemini, LLaMA, Qwen) to provide a comparative and grounded learning experience.
+AI Tutor is a premium, AI-powered learning platform designed to help students master their study materials through intelligent retrieval, multi-model analysis, and interactive assessments. This project leverages the latest LLM technologies (Gemini, LLaMA, Qwen) to provide a comparative and grounded learning experience.
 
 ---
 
